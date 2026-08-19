@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JusticeFirst Legal Advocates & Law Firm | Premier Litigation & Corporate Attorneys</title>
+  <meta name="description" content="JusticeFirst Legal Advocates & Law Firm delivers aggressive advocacy and strategic counsel in Corporate Law, Personal Injury, Criminal Defense, Family Law, and Estate Planning. Over $350M+ recovered for our clients.">
+  <meta name="keywords" content="Law Firm, Legal Advocates, Attorneys, Corporate Litigation, Personal Injury Lawyer, Criminal Defense, Confidential Legal Consultation">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / Meta Tags -->
+  <meta property="og:title" content="JusticeFirst Legal Advocates & Law Firm">
+  <meta property="og:description" content="Authoritative legal representation. Over $350M recovered for clients across high-stakes litigation, corporate law, and personal injury.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ===================================================================
+       PAGE PRELOADER
+       =================================================================== -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-scale-icon">
+      <svg viewBox="0 0 24 24">
+        <path d="M12 3v18M6 7l6-4 6 4M6 7L3 13h6L6 7zm12 0l-3 6h6l-3-6zM4 21h16" />
+      </svg>
+    </div>
+    <div class="preloader-spinner"></div>
+    <div class="preloader-text">JusticeFirst Advocates</div>
+  </div>
+
+  <!-- ===================================================================
+       TOP EMERGENCY & ADMISSIONS BAR
+       =================================================================== -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <div class="top-bar-item">
+          <span class="urgent-badge"><i class="fas fa-bolt"></i> 24/7 Rapid Response</span>
+        </div>
+        <div class="top-bar-item">
+          <i class="fas fa-phone-alt"></i>
+          <span>Emergency Hotline: <strong>+1 (800) 587-8423</strong></span>
+        </div>
+        <div class="top-bar-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Metropolitan Chambers, Suite 900, New York, NY</span>
+        </div>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-bar-item">
+          <i class="fas fa-shield-alt"></i>
+          <span>Strict Attorney-Client Confidentiality</span>
+        </div>
+        <div class="top-bar-item">
+          <i class="fas fa-award"></i>
+          <span>Top 1% National Trial Lawyers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       MAIN NAVIGATION HEADER
+       =================================================================== -->
+  <header id="mainHeader" class="main-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main Navigation">
+        
+        <!-- Logo -->
+        <a href="index.html" class="brand-logo" aria-label="JusticeFirst Legal Advocates Home">
+          <div class="logo-icon-box">
+            <i class="fas fa-balance-scale"></i>
+          </div>
+          <div class="brand-text-wrap">
+            <span class="brand-name">JUSTICE<span>FIRST</span></span>
+            <span class="brand-tagline">Legal Advocates & Law Firm</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="nav-menu" id="primaryNav">
+          <li><a href="index.html" class="nav-link active" id="navHome">Home</a></li>
+          <li><a href="practice-areas.html" class="nav-link" id="navPractice">Practice Areas</a></li>
+          <li><a href="attorneys.html" class="nav-link" id="navAttorneys">Our Attorneys</a></li>
+          <li><a href="case-results.html" class="nav-link" id="navResults">Case Results</a></li>
+          <li><a href="legal-guides.html" class="nav-link" id="navGuides">Legal Guides & FAQ</a></li>
+          <li><a href="consultation.html" class="nav-link" id="navConsult">Free Consultation</a></li>
+        </ul>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+            <i class="fas fa-sun"></i>
+          </button>
+          
+          <a href="consultation.html" class="btn btn-primary btn-sm btn-shimmer" id="headerCtaBtn">
+            <i class="fas fa-calendar-check"></i>
+            <span>Case Evaluation</span>
+          </a>
+
+          <button type="button" class="mobile-toggle-btn" id="mobileMenuToggle" aria-label="Open Navigation Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer & Overlay -->
+  <div id="mobileOverlay" class="mobile-nav-overlay"></div>
+  <aside id="mobileDrawer" class="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-nav-header">
+        <div class="brand-logo">
+          <div class="logo-icon-box">
+            <i class="fas fa-balance-scale"></i>
+          </div>
+          <span class="brand-name">JUSTICE<span>FIRST</span></span>
+        </div>
+        <button type="button" id="mobileMenuClose" class="modal-close-btn" aria-label="Close menu">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="active"><span>Home</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="practice-areas.html"><span>Practice Areas</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="attorneys.html"><span>Our Attorneys</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="case-results.html"><span>Case Results</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="legal-guides.html"><span>Legal Guides & FAQ</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="consultation.html"><span>Free Consultation</span> <i class="fas fa-chevron-right"></i></a>
+      </nav>
+    </div>
+
+    <div style="padding-top: 1.5rem; border-top: 1px solid var(--border-subtle);">
+      <a href="tel:18005878423" class="btn btn-primary" style="width: 100%; margin-bottom: 0.75rem;">
+        <i class="fas fa-phone-alt"></i> Call 24/7 Hotline
+      </a>
+      <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted);">Confidential & Protected by Law</p>
+    </div>
+  </aside>
+
+  <!-- ===================================================================
+       LIVE SETTLEMENT TICKER
+       =================================================================== -->
+  <div class="ticker-wrap" aria-label="Live Case Results Ticker">
+    <div class="ticker-content">
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Corporate Breach & Fraud: <strong class="ticker-gold">$14,500,000</strong> Settlement Won</span></div>
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Commercial Truck Collision: <strong class="ticker-gold">$6,800,000</strong> Jury Verdict</span></div>
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Medical Malpractice Liability: <strong class="ticker-gold">$9,250,000</strong> Recovery</span></div>
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Intellectual Property Dispute: <strong class="ticker-gold">$22,000,000</strong> Awarded</span></div>
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Catastrophic Workplace Injury: <strong class="ticker-gold">$5,100,000</strong> Resolved</span></div>
+      <!-- Duplicate for seamless loop -->
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Corporate Breach & Fraud: <strong class="ticker-gold">$14,500,000</strong> Settlement Won</span></div>
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Commercial Truck Collision: <strong class="ticker-gold">$6,800,000</strong> Jury Verdict</span></div>
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Medical Malpractice Liability: <strong class="ticker-gold">$9,250,000</strong> Recovery</span></div>
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Intellectual Property Dispute: <strong class="ticker-gold">$22,000,000</strong> Awarded</span></div>
+      <div class="ticker-item"><i class="fas fa-check-circle ticker-gold"></i> <span>Catastrophic Workplace Injury: <strong class="ticker-gold">$5,100,000</strong> Resolved</span></div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- ===================================================================
+         HERO BANNER SECTION
+         =================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-glow"></div>
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Hero Text Content -->
+          <div class="hero-content reveal-on-scroll">
+            <div class="hero-badge">
+              <i class="fas fa-gavel"></i>
+              <span>UNCOMPROMISING ADVOCACY & ELITE LITIGATION</span>
+            </div>
+            
+            <h1 class="hero-title">
+              When Your Rights & Future Are on the Line, <span class="text-gold-gradient">Justice Demands the Best.</span>
+            </h1>
+
+            <p class="hero-description">
+              JusticeFirst Legal Advocates is a premier trial and corporate law firm delivering aggressive representation, strategic counsel, and courtroom mastery. We fight fearlessly for individuals, founders, and corporations facing complex legal challenges.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="consultation.html" class="btn btn-primary btn-lg btn-shimmer" id="heroConsultBtn">
+                <i class="fas fa-balance-scale"></i>
+                <span>Get Free Case Evaluation</span>
+              </a>
+              <a href="case-results.html" class="btn btn-secondary btn-lg" id="heroTrackRecordBtn">
+                <i class="fas fa-chart-line"></i>
+                <span>Explore $350M+ Won</span>
+              </a>
+            </div>
+
+            <!-- Trust Badges Row -->
+            <div class="hero-trust-row">
+              <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-shield-alt"></i></div>
+                <div class="trust-text">
+                  <strong>Zero Legal Fees</strong>
+                  <span>Unless We Win Your Case</span>
+                </div>
+              </div>
+              <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-landmark"></i></div>
+                <div class="trust-text">
+                  <strong>State & Federal</strong>
+                  <span>Bar Certified Litigators</span>
+                </div>
+              </div>
+              <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-clock"></i></div>
+                <div class="trust-text">
+                  <strong>15-Minute</strong>
+                  <span>Emergency Response Time</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Hero Right: Quick Case Evaluation Card -->
+          <div class="hero-card-wrap reveal-on-scroll delay-200">
+            <div class="hero-consultation-card">
+              <div class="card-header-badge">
+                <span class="badge badge-gold"><i class="fas fa-lock"></i> 100% Confidential</span>
+                <span class="badge badge-success"><i class="fas fa-circle"></i> Advocates Online</span>
+              </div>
+
+              <h2 class="hero-card-title">Instant Case Assessment</h2>
+              <p class="hero-card-desc">Submit your details for a rapid confidential evaluation by a senior managing attorney.</p>
+
+              <form class="quick-form quick-consult-form" id="heroQuickForm">
+                <div class="form-group">
+                  <label class="form-label" for="quickName">Your Full Name *</label>
+                  <input type="text" id="quickName" name="quick_name" class="form-control" placeholder="e.g. Eleanor Vance" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quickPhone">Direct Phone Number *</label>
+                  <input type="tel" id="quickPhone" name="quick_phone" class="form-control" placeholder="e.g. +1 (555) 019-2834" required>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="quickPractice">Select Legal Area *</label>
+                  <select id="quickPractice" name="quick_practice" class="form-control" required>
+                    <option value="" disabled selected>Select Practice Area...</option>
+                    <option value="Personal Injury">Personal Injury & Catastrophic Accidents</option>
+                    <option value="Corporate Law">Corporate Litigation & Business Contracts</option>
+                    <option value="Criminal Defense">Federal & State Criminal Defense</option>
+                    <option value="Family & Estate">Family Law & High-Asset Estate Planning</option>
+                    <option value="Intellectual Property">Intellectual Property & Patent Disputes</option>
+                    <option value="Real Estate">Real Estate & Commercial Property Law</option>
+                  </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;" id="heroSubmitBtn">
+                  <i class="fas fa-paper-plane"></i> Request Immediate Review
+                </button>
+                
+                <p style="font-size: 0.75rem; color: var(--text-muted); text-align: center; margin-top: 0.5rem;">
+                  <i class="fas fa-user-shield"></i> Submitting this form does not create an attorney-client relationship until mutually agreed.
+                </p>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SETTLEMENT TRACK RECORD STATS COUNTER BAR
+         =================================================================== -->
+    <section class="stats-bar-section" aria-label="Law Firm Performance Metrics">
+      <div class="container">
+        <div class="stats-grid">
+          
+          <div class="stat-item reveal-on-scroll">
+            <div class="stat-number" data-target="350" data-prefix="$" data-suffix="M+">$0</div>
+            <div class="stat-label">Total Recovered</div>
+            <div class="stat-subtext">In verdicts and settlements for our clients</div>
+          </div>
+
+          <div class="stat-item reveal-on-scroll delay-100">
+            <div class="stat-number" data-target="98.7" data-prefix="" data-suffix="%">0%</div>
+            <div class="stat-label">Success Rate</div>
+            <div class="stat-subtext">Across state & federal trial proceedings</div>
+          </div>
+
+          <div class="stat-item reveal-on-scroll delay-200">
+            <div class="stat-number" data-target="32" data-prefix="" data-suffix="+">0</div>
+            <div class="stat-label">Years of Mastery</div>
+            <div class="stat-subtext">Of relentless courtroom advocacy</div>
+          </div>
+
+          <div class="stat-item reveal-on-scroll delay-300">
+            <div class="stat-number" data-target="4850" data-prefix="" data-suffix="+">0</div>
+            <div class="stat-label">Cases Resolved</div>
+            <div class="stat-subtext">Protecting individuals and enterprises</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CORE PRACTICE AREAS SECTION
+         =================================================================== -->
+    <section class="section" id="practiceAreasSection">
+      <div class="container">
+        <div class="section-title-wrap reveal-on-scroll">
+          <span class="section-subtitle"><i class="fas fa-briefcase"></i> Practice Areas</span>
+          <h2 class="section-title">Comprehensive Legal Solutions Tailored to Protect Your Interests</h2>
+          <p class="section-desc">Our multidisciplinary practice covers the full spectrum of high-stakes corporate disputes, criminal defense, serious injury claims, and wealth preservation.</p>
+        </div>
+
+        <div class="practice-grid">
+          
+          <!-- Practice 1: Personal Injury -->
+          <article class="practice-card reveal-on-scroll">
+            <div>
+              <div class="practice-icon-wrap">
+                <i class="fas fa-heart-pulse"></i>
+              </div>
+              <h3 class="practice-card-title">Personal Injury & Accidents</h3>
+              <p class="practice-card-desc">Aggressive compensation recovery for catastrophic vehicle collisions, wrongful death, medical malpractice, and industrial accidents.</p>
+              <div class="practice-card-tags">
+                <span class="practice-tag">Auto Accidents</span>
+                <span class="practice-tag">Medical Malpractice</span>
+                <span class="practice-tag">Wrongful Death</span>
+              </div>
+            </div>
+            <a href="practice-areas.html#injury" class="practice-card-link">
+              <span>View Practice Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <!-- Practice 2: Corporate Law -->
+          <article class="practice-card reveal-on-scroll delay-100">
+            <div>
+              <div class="practice-icon-wrap">
+                <i class="fas fa-building"></i>
+              </div>
+              <h3 class="practice-card-title">Corporate & Commercial Law</h3>
+              <p class="practice-card-desc">High-stakes contract negotiations, merger & acquisition advisory, shareholder disputes, and corporate compliance defence.</p>
+              <div class="practice-card-tags">
+                <span class="practice-tag">M&A Strategy</span>
+                <span class="practice-tag">Breach of Contract</span>
+                <span class="practice-tag">Securities</span>
+              </div>
+            </div>
+            <a href="practice-areas.html#corporate" class="practice-card-link">
+              <span>View Practice Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <!-- Practice 3: Criminal Defense -->
+          <article class="practice-card reveal-on-scroll delay-200">
+            <div>
+              <div class="practice-icon-wrap">
+                <i class="fas fa-gavel"></i>
+              </div>
+              <h3 class="practice-card-title">Federal & State Criminal Defense</h3>
+              <p class="practice-card-desc">Robust courtroom defense against federal indictments, white-collar financial charges, grand jury investigations, and major felonies.</p>
+              <div class="practice-card-tags">
+                <span class="practice-tag">White-Collar Crime</span>
+                <span class="practice-tag">Federal Trials</span>
+                <span class="practice-tag">Appeals</span>
+              </div>
+            </div>
+            <a href="practice-areas.html#criminal" class="practice-card-link">
+              <span>View Practice Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <!-- Practice 4: Family & Estate -->
+          <article class="practice-card reveal-on-scroll">
+            <div>
+              <div class="practice-icon-wrap">
+                <i class="fas fa-landmark"></i>
+              </div>
+              <h3 class="practice-card-title">Family Law & Wealth Estates</h3>
+              <p class="practice-card-desc">Sophisticated high-net-worth divorce resolutions, asset division, trusts, prenuptial agreements, and generational wealth preservation.</p>
+              <div class="practice-card-tags">
+                <span class="practice-tag">High-Asset Divorce</span>
+                <span class="practice-tag">Trusts & Wills</span>
+                <span class="practice-tag">Custody Strategy</span>
+              </div>
+            </div>
+            <a href="practice-areas.html#family" class="practice-card-link">
+              <span>View Practice Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <!-- Practice 5: Intellectual Property -->
+          <article class="practice-card reveal-on-scroll delay-100">
+            <div>
+              <div class="practice-icon-wrap">
+                <i class="fas fa-lightbulb"></i>
+              </div>
+              <h3 class="practice-card-title">Intellectual Property & Patents</h3>
+              <p class="practice-card-desc">Vigorous protection of proprietary technologies, patent infringement enforcement, trademark portfolios, and trade secret litigation.</p>
+              <div class="practice-card-tags">
+                <span class="practice-tag">Patent Litigation</span>
+                <span class="practice-tag">Trademark Defense</span>
+                <span class="practice-tag">Trade Secrets</span>
+              </div>
+            </div>
+            <a href="practice-areas.html#ip" class="practice-card-link">
+              <span>View Practice Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <!-- Practice 6: Real Estate & Land -->
+          <article class="practice-card reveal-on-scroll delay-200">
+            <div>
+              <div class="practice-icon-wrap">
+                <i class="fas fa-city"></i>
+              </div>
+              <h3 class="practice-card-title">Real Estate & Civil Litigation</h3>
+              <p class="practice-card-desc">Commercial property acquisitions, zoning disputes, construction defects, title actions, and landlord-tenant litigation.</p>
+              <div class="practice-card-tags">
+                <span class="practice-tag">Commercial Leases</span>
+                <span class="practice-tag">Zoning & Land Use</span>
+                <span class="practice-tag">Title Disputes</span>
+              </div>
+            </div>
+            <a href="practice-areas.html#realestate" class="practice-card-link">
+              <span>View Practice Details</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 3.5rem;" class="reveal-on-scroll">
+          <a href="practice-areas.html" class="btn btn-outline-gold btn-lg">
+            <i class="fas fa-list-check"></i> Explore All Specialized Practice Areas
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         ATTORNEYS SPOTLIGHT SECTION
+         =================================================================== -->
+    <section class="section" style="background: var(--bg-secondary);" id="attorneysSection">
+      <div class="container">
+        <div class="section-title-wrap reveal-on-scroll">
+          <span class="section-subtitle"><i class="fas fa-user-tie"></i> Legal Leadership</span>
+          <h2 class="section-title">Distinguished Senior Partners & Trial Counsel</h2>
+          <p class="section-desc">Educated at the nation’s top law academies with decades of proven courtroom triumphs and prestigious bar recognitions.</p>
+        </div>
+
+        <div class="attorney-grid">
+          
+          <!-- Attorney 1 -->
+          <article class="attorney-card reveal-on-scroll">
+            <div class="attorney-img-wrap">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Arthur Sterling, Senior Managing Partner" class="attorney-img" loading="lazy">
+              <span class="attorney-overlay-badge"><i class="fas fa-star"></i> Super Lawyers 2026</span>
+            </div>
+            <div class="attorney-info">
+              <h3 class="attorney-name">Arthur Sterling, Esq.</h3>
+              <div class="attorney-role">Senior Managing Partner | Commercial Litigation</div>
+              <div class="attorney-credentials">
+                <div><i class="fas fa-graduation-cap"></i> J.D., Harvard Law School (Summa Cum Laude)</div>
+                <div><i class="fas fa-landmark"></i> Admitted: NY, DC & U.S. Supreme Court</div>
+                <div><i class="fas fa-trophy"></i> 26+ Years High-Stakes Litigation Experience</div>
+              </div>
+              <div class="attorney-socials">
+                <a href="consultation.html?attorney=sterling" class="attorney-consult-btn">
+                  <span>Consult with Arthur</span> <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Attorney 2 -->
+          <article class="attorney-card reveal-on-scroll delay-100">
+            <div class="attorney-img-wrap">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Victoria Montgomery, Partner Criminal Defense" class="attorney-img" loading="lazy">
+              <span class="attorney-overlay-badge"><i class="fas fa-shield-alt"></i> Top 100 Trial Advocates</span>
+            </div>
+            <div class="attorney-info">
+              <h3 class="attorney-name">Victoria Montgomery, J.D.</h3>
+              <div class="attorney-role">Partner | Federal Criminal Defense</div>
+              <div class="attorney-credentials">
+                <div><i class="fas fa-graduation-cap"></i> J.D., Columbia Law School</div>
+                <div><i class="fas fa-landmark"></i> Admitted: NY, CA & U.S. Federal Courts</div>
+                <div><i class="fas fa-trophy"></i> Former Federal Prosecutor with 99% Trial Wins</div>
+              </div>
+              <div class="attorney-socials">
+                <a href="consultation.html?attorney=montgomery" class="attorney-consult-btn">
+                  <span>Consult with Victoria</span> <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Attorney 3 -->
+          <article class="attorney-card reveal-on-scroll delay-200">
+            <div class="attorney-img-wrap">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80" alt="Marcus Vance, Senior Partner Personal Injury" class="attorney-img" loading="lazy">
+              <span class="attorney-overlay-badge"><i class="fas fa-check-double"></i> Multi-Million Dollar Advocates</span>
+            </div>
+            <div class="attorney-info">
+              <h3 class="attorney-name">Marcus Vance, Esq.</h3>
+              <div class="attorney-role">Partner | Catastrophic Personal Injury</div>
+              <div class="attorney-credentials">
+                <div><i class="fas fa-graduation-cap"></i> J.D., Yale Law School</div>
+                <div><i class="fas fa-landmark"></i> Admitted: NY, NJ, FL State Bars</div>
+                <div><i class="fas fa-trophy"></i> Over $180M Recovered for Injured Victims</div>
+              </div>
+              <div class="attorney-socials">
+                <a href="consultation.html?attorney=vance" class="attorney-consult-btn">
+                  <span>Consult with Marcus</span> <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Attorney 4 -->
+          <article class="attorney-card reveal-on-scroll delay-300">
+            <div class="attorney-img-wrap">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80" alt="Elena Rostova, Partner Intellectual Property" class="attorney-img" loading="lazy">
+              <span class="attorney-overlay-badge"><i class="fas fa-award"></i> IP Litigator of the Year</span>
+            </div>
+            <div class="attorney-info">
+              <h3 class="attorney-name">Elena Rostova, LL.M.</h3>
+              <div class="attorney-role">Partner | Intellectual Property & Technology</div>
+              <div class="attorney-credentials">
+                <div><i class="fas fa-graduation-cap"></i> LL.M., Stanford Law School</div>
+                <div><i class="fas fa-landmark"></i> USPTO Registered Patent Attorney</div>
+                <div><i class="fas fa-trophy"></i> Silicon Valley Tech & Fortune 500 Counsel</div>
+              </div>
+              <div class="attorney-socials">
+                <a href="consultation.html?attorney=rostova" class="attorney-consult-btn">
+                  <span>Consult with Elena</span> <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 3.5rem;" class="reveal-on-scroll">
+          <a href="attorneys.html" class="btn btn-secondary btn-lg">
+            <i class="fas fa-users"></i> Meet Our Full Legal Team & Bar Admissions
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CASE RESULTS HIGHLIGHTS SECTION
+         =================================================================== -->
+    <section class="section" id="caseResultsSection">
+      <div class="container">
+        <div class="section-title-wrap reveal-on-scroll">
+          <span class="section-subtitle"><i class="fas fa-trophy"></i> Proven Track Record</span>
+          <h2 class="section-title">Milestone Verdicts & Confidential Settlements</h2>
+          <p class="section-desc">While every case is unique, our relentless approach consistently produces record-setting financial recoveries and total dismissals.</p>
+        </div>
+
+        <div class="case-results-grid">
+          
+          <!-- Case 1 -->
+          <article class="case-card reveal-on-scroll">
+            <div class="case-card-header">
+              <div class="case-settlement-amount">$18,500,000</div>
+              <span class="case-type-badge">Corporate Fraud</span>
+            </div>
+            <h3 class="case-title">Multi-Jurisdictional Shareholder Breach</h3>
+            <p class="case-desc">Secured full recovery plus punitive damages for minority stakeholders following an orchestrated corporate asset dissipation scheme by majority directors.</p>
+            <div class="case-meta-row">
+              <span><i class="fas fa-landmark"></i> Southern District NY</span>
+              <span><i class="fas fa-check"></i> Settlement in Mediation</span>
+            </div>
+          </article>
+
+          <!-- Case 2 -->
+          <article class="case-card reveal-on-scroll delay-100">
+            <div class="case-card-header">
+              <div class="case-settlement-amount">$8,750,000</div>
+              <span class="case-type-badge">Trucking Collision</span>
+            </div>
+            <h3 class="case-title">Commercial Fleet Spinal Injury Settlement</h3>
+            <p class="case-desc">Represented a family severely injured in a multi-vehicle highway crash caused by an overworked commercial driver and safety compliance violations.</p>
+            <div class="case-meta-row">
+              <span><i class="fas fa-landmark"></i> State Supreme Court</span>
+              <span><i class="fas fa-check"></i> Pre-Trial Settlement</span>
+            </div>
+          </article>
+
+          <!-- Case 3 -->
+          <article class="case-card reveal-on-scroll delay-200">
+            <div class="case-card-header">
+              <div class="case-settlement-amount">$12,200,000</div>
+              <span class="case-type-badge">Patent Infringement</span>
+            </div>
+            <h3 class="case-title">Biotech Proprietary Algorithm Defense</h3>
+            <p class="case-desc">Enforced patent rights on behalf of an emerging medical AI startup against an international pharmaceutical conglomerate, securing royalties and back damages.</p>
+            <div class="case-meta-row">
+              <span><i class="fas fa-landmark"></i> Federal District Court</span>
+              <span><i class="fas fa-check"></i> Jury Verdict</span>
+            </div>
+          </article>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 3.5rem;" class="reveal-on-scroll">
+          <a href="case-results.html" class="btn btn-primary btn-lg btn-shimmer">
+            <i class="fas fa-scale-balanced"></i> View Complete Case Outcome Ledger
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CLIENT TESTIMONIALS SECTION
+         =================================================================== -->
+    <section class="section" style="background: var(--bg-secondary);" id="testimonialsSection">
+      <div class="container">
+        <div class="section-title-wrap reveal-on-scroll">
+          <span class="section-subtitle"><i class="fas fa-comments"></i> Testimonials</span>
+          <h2 class="section-title">What Our Clients Say About JusticeFirst</h2>
+          <p class="section-desc">Unwavering dedication to client care, strategic precision, and relentless trial readiness.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          
+          <div class="testimonial-card reveal-on-scroll">
+            <div>
+              <div class="stars-rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-quote">
+                "When our company faced an existential patent lawsuit from a predatory competitor, Arthur Sterling and his team dissected their claims flawlessly. They didn't just win; they safeguarded our life's work."
+              </p>
+            </div>
+            <div class="testimonial-client">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Sarah Lin" class="client-avatar">
+              <div class="client-info">
+                <strong>Sarah Lin</strong>
+                <span>Founder & CEO, ApexBio Labs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal-on-scroll delay-100">
+            <div>
+              <div class="stars-rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-quote">
+                "Marcus Vance treated my family with tremendous empathy after my catastrophic accident. He took on an army of insurance defense lawyers and achieved a settlement that secured my children's future forever."
+              </p>
+            </div>
+            <div class="testimonial-client">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="David K." class="client-avatar">
+              <div class="client-info">
+                <strong>David K. Richardson</strong>
+                <span>Personal Injury Client</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal-on-scroll delay-200">
+            <div>
+              <div class="stars-rating">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-quote">
+                "Victoria Montgomery's deep grasp of federal judicial procedure is unparalleled. Her cross-examination dismantled the prosecution's key witness, leading to a complete dismissal of all counts."
+              </p>
+            </div>
+            <div class="testimonial-client">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Michael Thorne" class="client-avatar">
+              <div class="client-info">
+                <strong>Michael Thorne</strong>
+                <span>Financial Executive</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         FREQUENTLY ASKED QUESTIONS SECTION
+         =================================================================== -->
+    <section class="section" id="faqSection">
+      <div class="container">
+        <div class="section-title-wrap reveal-on-scroll">
+          <span class="section-subtitle"><i class="fas fa-circle-question"></i> Client Inquiries</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Clear answers to help you navigate your legal journey with complete confidence.</p>
+        </div>
+
+        <div class="faq-wrap">
+          
+          <div class="faq-item active reveal-on-scroll">
+            <div class="faq-header">
+              <span>How does the contingency fee structure work?</span>
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-body-content">
+                For personal injury and selected commercial litigation matters, we operate strictly on a contingency fee basis. This means you pay <strong>zero upfront fees or out-of-pocket costs</strong>. Our legal fees and expenses are deducted as an agreed percentage only after we successfully recover compensation or secure a verdict in your favor. If there is no recovery, you owe us nothing.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal-on-scroll delay-100">
+            <div class="faq-header">
+              <span>What happens during the initial confidential case evaluation?</span>
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-body-content">
+                During your free evaluation, an experienced trial attorney will review the factual timeline of your situation, assess liability, calculate potential damages, explain the applicable statutory deadlines, and outline clear strategic options. Everything shared is 100% protected under strict Attorney-Client privilege.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal-on-scroll delay-200">
+            <div class="faq-header">
+              <span>How quickly will your attorneys respond to an urgent legal matter?</span>
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-body-content">
+                We maintain an active 24/7 Rapid Response team for urgent emergencies, including immediate arrest defense, emergency injunctions, and critical incident investigations. When you call our emergency line (+1 800-587-8423), a duty attorney will connect with you within 15 minutes.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal-on-scroll delay-300">
+            <div class="faq-header">
+              <span>Do you handle complex litigation outside of New York?</span>
+              <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+            </div>
+            <div class="faq-body">
+              <div class="faq-body-content">
+                Yes. Our senior partners are admitted to multiple state bars, federal district courts, appellate circuits, and the Supreme Court of the United States. For matters in other jurisdictions, we regularly appear <em>pro hac vice</em> alongside trusted local counsel.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;" class="reveal-on-scroll">
+          <a href="legal-guides.html" class="btn btn-outline-gold">
+            <i class="fas fa-book-open"></i> Read Full Legal Knowledge Base & Guides
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CALL TO ACTION BANNER
+         =================================================================== -->
+    <section class="section" style="background: linear-gradient(135deg, #251814 0%, #1A100D 100%); border-top: 1px solid var(--border-gold); border-bottom: 1px solid var(--border-gold); color: #FFFDF9;">
+      <div class="container" style="text-align: center;">
+        <div class="reveal-on-scroll" style="max-width: 800px; margin: 0 auto;">
+          <span class="badge badge-gold" style="margin-bottom: 1rem;"><i class="fas fa-shield-halved"></i> Protect Your Rights Today</span>
+          <h2 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1.25rem; color: #FFFDF9;">Do Not Delay. Time Limits Apply to Every Legal Claim.</h2>
+          <p style="font-size: 1.15rem; color: #D7CCC5; margin-bottom: 2.25rem;">
+            Statutes of limitations strictly govern the window in which you can seek justice or defend your business. Contact our senior trial advocates today for a free confidential consultation.
+          </p>
+          <div style="display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;">
+            <a href="consultation.html" class="btn btn-primary btn-lg btn-shimmer">
+              <i class="fas fa-file-signature"></i> Begin Free Case Evaluation
+            </a>
+            <a href="tel:18005878423" class="btn btn-secondary btn-lg" style="color: var(--text-primary);">
+              <i class="fas fa-phone-alt"></i> Call (800) 587-8423
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       FOOTER
+       =================================================================== -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Col 1: Brand -->
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="logo-icon-box">
+              <i class="fas fa-balance-scale"></i>
+            </div>
+            <div class="brand-text-wrap">
+              <span class="brand-name">JUSTICE<span>FIRST</span></span>
+              <span class="brand-tagline">Legal Advocates & Law Firm</span>
+            </div>
+          </div>
+          <p>
+            An authoritative, nationally acclaimed legal practice providing tireless courtroom advocacy, strategic corporate counsel, and relentless dedication to justice.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Practice Areas -->
+        <div>
+          <h4 class="footer-col-title">Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="practice-areas.html#injury">Personal Injury & Accidents</a></li>
+            <li><a href="practice-areas.html#corporate">Corporate & Commercial Law</a></li>
+            <li><a href="practice-areas.html#criminal">Federal Criminal Defense</a></li>
+            <li><a href="practice-areas.html#family">Family Law & High-Asset Estates</a></li>
+            <li><a href="practice-areas.html#ip">Intellectual Property & Patents</a></li>
+            <li><a href="practice-areas.html#realestate">Real Estate & Civil Litigation</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Quick Navigation -->
+        <div>
+          <h4 class="footer-col-title">Law Firm</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Overview</a></li>
+            <li><a href="attorneys.html">Our Senior Attorneys</a></li>
+            <li><a href="case-results.html">Case Results & Metrics</a></li>
+            <li><a href="legal-guides.html">Legal Knowledge Guides</a></li>
+            <li><a href="consultation.html">Schedule Free Consultation</a></li>
+            <li><a href="index.html#faqSection">Client FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter & Direct Contact -->
+        <div>
+          <h4 class="footer-col-title">Legal Briefings</h4>
+          <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.8rem;">
+            Subscribe to our bi-weekly executive legal alerts, regulatory changes, and litigation insights.
+          </p>
+          <form class="footer-newsletter-form" id="newsletterForm">
+            <input type="email" class="form-control" placeholder="Enter corporate email..." required aria-label="Email address">
+            <button type="submit" class="btn btn-primary btn-sm" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+          </form>
+          <div style="margin-top: 1.5rem; font-size: 0.85rem; color: var(--text-muted);">
+            <div><i class="fas fa-phone-alt" style="color: var(--accent-gold); margin-right: 0.5rem;"></i> +1 (800) 587-8423</div>
+            <div style="margin-top: 0.4rem;"><i class="fas fa-envelope" style="color: var(--accent-gold); margin-right: 0.5rem;"></i> intake@justicefirstlegal.com</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Row -->
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 JusticeFirst Legal Advocates & Law Firm LLP. All rights reserved.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Representation</a>
+          <a href="#">Attorney Advertising Notice</a>
+          <a href="#">Disclaimer</a>
+        </div>
+        <div style="width: 100%; text-align: center; margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed rgba(255,255,255,0.06); font-size: 0.85rem; color: var(--text-muted);">
+          Developed with distinction by <a href="https://github.com/thehamna73-oss" target="_blank" rel="noopener noreferrer" style="color: var(--accent-gold-light); font-weight: 600;"><i class="fab fa-github"></i> Hamna Imtiaz (thehamna73-oss)</a> | Web Development Capstone Project
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       BACK TO TOP BUTTON
+       =================================================================== -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to Top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript Modules -->
+  <script src="js/main.js"></script>
+  <script src="js/case-results.js"></script>
+  <script src="js/consultation.js"></script>
+</body>
+</html>

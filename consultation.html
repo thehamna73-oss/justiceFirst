@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Confidential Case Evaluation | JusticeFirst Legal Advocates</title>
+  <meta name="description" content="Request a confidential, zero-obligation case evaluation with a senior managing attorney at JusticeFirst Legal Advocates. 100% protected under attorney-client privilege.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style>
+    /* Wizard Specific Custom Layout */
+    .wizard-progress-track {
+      width: 100%;
+      height: 6px;
+      background: var(--bg-tertiary);
+      border-radius: var(--radius-full);
+      margin-bottom: 2.5rem;
+      overflow: hidden;
+      position: relative;
+    }
+    .wizard-progress-bar {
+      height: 100%;
+      width: 25%;
+      background: linear-gradient(90deg, #C59B27, #E5C058);
+      transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .wizard-step-indicators {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+    .step-indicator-item {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      position: relative;
+    }
+    .step-indicator-item .step-circle {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 0.4rem auto;
+      font-weight: 700;
+      transition: all var(--transition-fast);
+    }
+    .step-indicator-item.active {
+      color: var(--accent-gold-light);
+      font-weight: 600;
+    }
+    .step-indicator-item.active .step-circle {
+      background: var(--accent-gold);
+      color: #070D18;
+      border-color: var(--accent-gold-light);
+      box-shadow: 0 0 15px rgba(197, 155, 39, 0.4);
+    }
+    .step-indicator-item.completed .step-circle {
+      background: rgba(16, 185, 129, 0.2);
+      color: #10B981;
+      border-color: #10B981;
+    }
+    .time-slot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+    .time-slot-btn {
+      padding: 0.65rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      text-align: center;
+      transition: all var(--transition-fast);
+      cursor: pointer;
+    }
+    .time-slot-btn:hover {
+      border-color: var(--accent-gold);
+      color: var(--text-primary);
+    }
+    .time-slot-btn.selected {
+      background: var(--accent-gold-soft);
+      border-color: var(--accent-gold);
+      color: var(--accent-gold-light);
+      font-weight: 700;
+    }
+    .file-dropzone {
+      border: 2px dashed var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      background: rgba(11, 19, 34, 0.5);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+    .file-dropzone:hover {
+      background: rgba(197, 155, 39, 0.05);
+      border-color: var(--accent-gold-light);
+    }
+    .wizard-nav-btns {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-scale-icon">
+      <svg viewBox="0 0 24 24">
+        <path d="M12 3v18M6 7l6-4 6 4M6 7L3 13h6L6 7zm12 0l-3 6h6l-3-6zM4 21h16" />
+      </svg>
+    </div>
+    <div class="preloader-spinner"></div>
+    <div class="preloader-text">Confidential Intake Portal</div>
+  </div>
+
+  <!-- Top Emergency Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <div class="top-bar-item"><span class="urgent-badge"><i class="fas fa-bolt"></i> 24/7 Priority Evaluation</span></div>
+        <div class="top-bar-item"><i class="fas fa-phone-alt"></i> <span>Direct Line: <strong>+1 (800) 587-8423</strong></span></div>
+      </div>
+      <div class="top-bar-right">
+        <div class="top-bar-item"><i class="fas fa-lock"></i> <span>256-Bit Encrypted Confidential Intake</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header id="mainHeader" class="main-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main Navigation">
+        <a href="index.html" class="brand-logo">
+          <div class="logo-icon-box"><i class="fas fa-balance-scale"></i></div>
+          <div class="brand-text-wrap">
+            <span class="brand-name">JUSTICE<span>FIRST</span></span>
+            <span class="brand-tagline">Legal Advocates & Law Firm</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="practice-areas.html" class="nav-link">Practice Areas</a></li>
+          <li><a href="attorneys.html" class="nav-link">Our Attorneys</a></li>
+          <li><a href="case-results.html" class="nav-link">Case Results</a></li>
+          <li><a href="legal-guides.html" class="nav-link">Legal Guides & FAQ</a></li>
+          <li><a href="consultation.html" class="nav-link active">Free Consultation</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode"><i class="fas fa-sun"></i></button>
+          <a href="tel:18005878423" class="btn btn-primary btn-sm btn-shimmer"><i class="fas fa-phone-alt"></i> <span>Call Us 24/7</span></a>
+          <button type="button" class="mobile-toggle-btn" id="mobileMenuToggle"><i class="fas fa-bars"></i></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileOverlay" class="mobile-nav-overlay"></div>
+  <aside id="mobileDrawer" class="mobile-nav-drawer">
+    <div>
+      <div class="mobile-nav-header">
+        <div class="brand-logo">
+          <div class="logo-icon-box"><i class="fas fa-balance-scale"></i></div>
+          <span class="brand-name">JUSTICE<span>FIRST</span></span>
+        </div>
+        <button type="button" id="mobileMenuClose" class="modal-close-btn"><i class="fas fa-times"></i></button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="index.html"><span>Home</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="practice-areas.html"><span>Practice Areas</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="attorneys.html"><span>Our Attorneys</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="case-results.html"><span>Case Results</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="legal-guides.html"><span>Legal Guides & FAQ</span> <i class="fas fa-chevron-right"></i></a>
+        <a href="consultation.html" class="active"><span>Free Consultation</span> <i class="fas fa-chevron-right"></i></a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Page Banner -->
+  <section class="section-sm" style="background: linear-gradient(180deg, #FAF8F5 0%, #F1EAE0 100%); border-bottom: 1px solid var(--border-subtle); padding: 4.5rem 0 2.5rem 0;">
+    <div class="container text-center" style="text-align: center;">
+      <span class="section-subtitle reveal-on-scroll"><i class="fas fa-shield-alt"></i> Zero-Risk Case Evaluation</span>
+      <h1 class="reveal-on-scroll delay-100" style="margin-bottom: 1rem;">Free Confidential <span class="text-gold-gradient">Case Evaluation</span></h1>
+      <p class="section-desc reveal-on-scroll delay-200" style="max-width: 680px; margin: 0 auto;">
+        Tell us about your legal situation. A senior trial attorney will personally assess your case, explain your legal remedies, and formulate a winning strategy.
+      </p>
+    </div>
+  </section>
+
+  <!-- Consultation Main Section -->
+  <main class="section" style="padding-top: 3.5rem;">
+    <div class="container">
+      <div style="max-width: 860px; margin: 0 auto;">
+        
+        <!-- Trust Banner Above Form -->
+        <div class="card-glass reveal-on-scroll" style="margin-bottom: 2rem; padding: 1.25rem 1.75rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; border-color: var(--border-gold);">
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <i class="fas fa-user-lock" style="font-size: 1.5rem; color: var(--accent-gold);"></i>
+            <div>
+              <strong style="font-size: 0.95rem; display: block;">Protected by Attorney-Client Privilege</strong>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">All submissions are encrypted and completely confidential under law.</span>
+            </div>
+          </div>
+          <span class="badge badge-success"><i class="fas fa-circle"></i> Senior Partners on Duty</span>
+        </div>
+
+        <!-- Wizard Card -->
+        <div class="card-glass reveal-on-scroll delay-100" id="consultationWizardCard" style="padding: 2.5rem 2rem;">
+          
+          <!-- Wizard Step Indicators -->
+          <div class="wizard-step-indicators">
+            <div class="step-indicator-item active" id="stepIndicator1">
+              <div class="step-circle">1</div>
+              <span>Category</span>
+            </div>
+            <div class="step-indicator-item" id="stepIndicator2">
+              <div class="step-circle">2</div>
+              <span>Incident Facts</span>
+            </div>
+            <div class="step-indicator-item" id="stepIndicator3">
+              <div class="step-circle">3</div>
+              <span>Damages</span>
+            </div>
+            <div class="step-indicator-item" id="stepIndicator4">
+              <div class="step-circle">4</div>
+              <span>Contact & Time</span>
+            </div>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="wizard-progress-track">
+            <div class="wizard-progress-bar" id="wizardProgressBar"></div>
+          </div>
+
+          <!-- Form Element -->
+          <form id="consultationWizardForm" class="quick-form">
+            
+            <!-- ================= STEP 1: CATEGORY & URGENCY ================= -->
+            <div class="wizard-step active" id="step1">
+              <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem;"><i class="fas fa-scale-balanced" style="color: var(--accent-gold);"></i> Step 1: Legal Category & Urgency</h3>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Select the primary practice area that matches your legal concern.</p>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label" for="consultPractice">Practice Discipline *</label>
+                <select id="consultPractice" name="practice_area" class="form-control" required>
+                  <option value="" disabled selected>Select Primary Area...</option>
+                  <option value="Personal Injury">Personal Injury & Catastrophic Accidents</option>
+                  <option value="Corporate Law">Corporate Litigation & Commercial Disputes</option>
+                  <option value="Criminal Defense">Federal & State Criminal Defense</option>
+                  <option value="Family Law">High-Asset Family Law & Estates</option>
+                  <option value="Intellectual Property">Intellectual Property, Patents & Tech</option>
+                  <option value="Real Estate">Real Estate & Commercial Property Law</option>
+                </select>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label" for="consultUrgency">Urgency Level *</label>
+                <select id="consultUrgency" name="urgency" class="form-control" required>
+                  <option value="Standard">Standard (Review within 24 Hours)</option>
+                  <option value="High">High (Impending Court Date / 48-Hour Deadline)</option>
+                  <option value="Emergency">Emergency (Active Arrest / Ongoing Investigation - Call within 15 mins)</option>
+                </select>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label" for="consultDate">Approximate Date of Incident / Contract Dispute</label>
+                <input type="date" id="consultDate" name="incident_date" class="form-control">
+              </div>
+
+              <div class="wizard-nav-btns" style="justify-content: flex-end;">
+                <button type="button" class="btn btn-primary" data-wizard-next>
+                  <span>Continue to Step 2</span> <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- ================= STEP 2: INCIDENT FACTS ================= -->
+            <div class="wizard-step" id="step2" style="display: none;">
+              <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem;"><i class="fas fa-file-lines" style="color: var(--accent-gold);"></i> Step 2: What Happened?</h3>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Provide a concise overview of the event, opposing entities, or dispute background.</p>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label" for="consultOpposingParty">Opposing Party / Company / Institution (If known)</label>
+                <input type="text" id="consultOpposingParty" name="opposing_party" class="form-control" placeholder="e.g. Acme Logistics Corp, Memorial General Hospital, State of NY">
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label" for="consultDescription">Detailed Summary of the Matter *</label>
+                <textarea id="consultDescription" name="matter_description" class="form-control" rows="5" placeholder="Please describe what happened, when it occurred, and any actions taken so far..." required></textarea>
+              </div>
+
+              <div class="wizard-nav-btns">
+                <button type="button" class="btn btn-secondary" data-wizard-prev>
+                  <i class="fas fa-arrow-left"></i> <span>Back</span>
+                </button>
+                <button type="button" class="btn btn-primary" data-wizard-next>
+                  <span>Continue to Step 3</span> <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- ================= STEP 3: DAMAGES & PREFERRED ADVOCATE ================= -->
+            <div class="wizard-step" id="step3" style="display: none;">
+              <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem;"><i class="fas fa-coins" style="color: var(--accent-gold);"></i> Step 3: Estimated Losses & Attorney Preference</h3>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Help us match your case with the ideal partner or trial team.</p>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label" for="consultEstimatedValue">Estimated Financial Impact / Injury Extent *</label>
+                <select id="consultEstimatedValue" name="estimated_value" class="form-control" required>
+                  <option value="" disabled selected>Select estimated scope...</option>
+                  <option value="Under $100k">Under $100,000</option>
+                  <option value="$100k - $500k">$100,000 – $500,000</option>
+                  <option value="$500k - $2M">$500,000 – $2,000,000</option>
+                  <option value="Over $2M">Over $2,000,000 (Major Commercial / Catastrophic Loss)</option>
+                  <option value="Non-Monetary">Non-Monetary (Criminal Defense / Custody / Injunction)</option>
+                </select>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label" for="consultAttorneyPref">Preferred Senior Counsel</label>
+                <select id="consultAttorneyPref" name="attorney_preference" class="form-control">
+                  <option value="Any Available Partner">Assign Most Suitable Senior Partner (Recommended)</option>
+                  <option value="Arthur Sterling, Esq.">Arthur Sterling, Esq. (Harvard - Corporate/Litigation)</option>
+                  <option value="Victoria Montgomery, J.D.">Victoria Montgomery, J.D. (Columbia - Criminal Defense)</option>
+                  <option value="Marcus Vance, Esq.">Marcus Vance, Esq. (Yale - Personal Injury)</option>
+                  <option value="Elena Rostova, LL.M.">Elena Rostova, LL.M. (Stanford - IP & Tech)</option>
+                  <option value="Jonathan Hayes, Esq.">Jonathan Hayes, Esq. (NYU - Estates & Family)</option>
+                </select>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label">Attach Supporting Documents (Contracts, Police Reports, Medical Records)</label>
+                <label for="caseDocsUpload" class="file-dropzone" id="caseDocsLabel">
+                  <i class="fas fa-cloud-arrow-up" style="font-size: 2rem; color: var(--accent-gold); margin-bottom: 0.5rem; display: block;"></i>
+                  <span style="font-size: 0.95rem; font-weight: 600; display: block;">Click to Browse or Drag Files Here</span>
+                  <span style="font-size: 0.8rem; color: var(--text-muted);">Supported formats: PDF, DOCX, JPG, PNG (Max 25MB)</span>
+                  <input type="file" id="caseDocsUpload" name="case_documents" multiple style="display: none;">
+                </label>
+              </div>
+
+              <div class="wizard-nav-btns">
+                <button type="button" class="btn btn-secondary" data-wizard-prev>
+                  <i class="fas fa-arrow-left"></i> <span>Back</span>
+                </button>
+                <button type="button" class="btn btn-primary" data-wizard-next>
+                  <span>Continue to Step 4</span> <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- ================= STEP 4: CONTACT INFO & APPOINTMENT ================= -->
+            <div class="wizard-step" id="step4" style="display: none;">
+              <h3 style="font-size: 1.35rem; margin-bottom: 0.4rem;"><i class="fas fa-calendar-check" style="color: var(--accent-gold);"></i> Step 4: Contact & Appointment Schedule</h3>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Where should our senior advocate reach you for the confidential assessment?</p>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+                <div class="form-group">
+                  <label class="form-label" for="consultFullName">Your Full Legal Name *</label>
+                  <input type="text" id="consultFullName" name="full_name" class="form-control" placeholder="e.g. Katherine Pierce" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="consultPhone">Direct Phone Number *</label>
+                  <input type="tel" id="consultPhone" name="phone_number" class="form-control" placeholder="+1 (555) 000-0000" required>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label" for="consultEmail">Confidential Email Address *</label>
+                <input type="email" id="consultEmail" name="email" class="form-control" placeholder="client@example.com" required>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label class="form-label">Preferred Consultation Time Slot *</label>
+                <input type="hidden" id="selectedTimeSlot" name="selected_time_slot" value="Morning (9:00 AM - 12:00 PM)">
+                <div class="time-slot-grid">
+                  <div class="time-slot-btn selected" data-slot="Morning (9:00 AM - 12:00 PM)">
+                    <i class="fas fa-sun"></i> Morning<br><small>9AM - 12PM</small>
+                  </div>
+                  <div class="time-slot-btn" data-slot="Afternoon (12:00 PM - 3:00 PM)">
+                    <i class="fas fa-cloud-sun"></i> Afternoon<br><small>12PM - 3PM</small>
+                  </div>
+                  <div class="time-slot-btn" data-slot="Late Day (3:00 PM - 6:00 PM)">
+                    <i class="fas fa-moon"></i> Evening<br><small>3PM - 6PM</small>
+                  </div>
+                  <div class="time-slot-btn" data-slot="Immediate Callback (15 Mins)">
+                    <i class="fas fa-bolt"></i> Urgent<br><small>Next 15 Mins</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.5rem;">
+                <label style="display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.85rem; color: var(--text-secondary); cursor: pointer;">
+                  <input type="checkbox" required style="margin-top: 0.25rem;">
+                  <span>I agree to receive confidential case communications. I understand that submitting this intake form does not create an attorney-client contract until formally retained.</span>
+                </label>
+              </div>
+
+              <div class="wizard-nav-btns">
+                <button type="button" class="btn btn-secondary" data-wizard-prev>
+                  <i class="fas fa-arrow-left"></i> <span>Back</span>
+                </button>
+                <button type="submit" class="btn btn-primary btn-lg btn-shimmer" id="finalSubmitBtn">
+                  <i class="fas fa-lock"></i> <span>Submit Confidential Evaluation</span>
+                </button>
+              </div>
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ===================================================================
+       CONFIRMATION SUCCESS MODAL
+       =================================================================== -->
+  <div id="consultationSuccessModal" class="modal-backdrop">
+    <div class="modal-box" style="text-align: center;">
+      <button type="button" class="modal-close-btn" data-modal-close aria-label="Close modal"><i class="fas fa-times"></i></button>
+      
+      <div style="width: 72px; height: 72px; border-radius: 50%; background: rgba(16,185,129,0.15); border: 2px solid #10B981; color: #10B981; font-size: 2rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem auto;">
+        <i class="fas fa-check"></i>
+      </div>
+
+      <span class="badge badge-gold" style="margin-bottom: 0.8rem;"><i class="fas fa-shield-alt"></i> Intake Encrypted & Logged</span>
+      <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Evaluation Request Received</h2>
+      <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem;">
+        Thank you, <strong id="confirmationClientName" style="color: var(--text-primary);">Valued Client</strong>. Your case file has been assigned to our senior review committee.
+      </p>
+
+      <div class="card-glass" style="background: var(--bg-tertiary); padding: 1.25rem; margin-bottom: 1.75rem; text-align: left;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.9rem;">
+          <span style="color: var(--text-muted);">Confidential Case File Ref:</span>
+          <strong id="confirmationRefCode" style="color: var(--accent-gold-light); font-family: var(--font-serif); font-size: 1.1rem;">JF-894201</strong>
+        </div>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.9rem;">
+          <span style="color: var(--text-muted);">Assigned Reviewer:</span>
+          <strong style="color: var(--text-primary);">Senior Trial Partner Committee</strong>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.9rem;">
+          <span style="color: var(--text-muted);">Target Callback:</span>
+          <strong style="color: #10B981;">Within Your Selected Time Window</strong>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 1rem; justify-content: center;">
+        <a href="index.html" class="btn btn-primary" style="flex: 1;"><i class="fas fa-home"></i> Return to Homepage</a>
+        <a href="tel:18005878423" class="btn btn-secondary" style="flex: 1;"><i class="fas fa-phone-alt"></i> Call Now If Urgent</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="logo-icon-box"><i class="fas fa-balance-scale"></i></div>
+            <div class="brand-text-wrap"><span class="brand-name">JUSTICE<span>FIRST</span></span><span class="brand-tagline">Legal Advocates & Law Firm</span></div>
+          </div>
+          <p>Confidential intake and legal assessment for individuals and corporate clients.</p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="practice-areas.html#injury">Personal Injury</a></li>
+            <li><a href="practice-areas.html#corporate">Corporate Litigation</a></li>
+            <li><a href="practice-areas.html#criminal">Criminal Defense</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="practice-areas.html">Practice Areas</a></li>
+            <li><a href="attorneys.html">Our Attorneys</a></li>
+            <li><a href="case-results.html">Case Results</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Emergency Hotline</h4>
+          <p style="font-size: 0.9rem; color: var(--text-muted);">Speak with a duty advocate immediately:</p>
+          <a href="tel:18005878423" class="btn btn-primary btn-sm" style="margin-top: 0.75rem;"><i class="fas fa-phone-alt"></i> +1 (800) 587-8423</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 JusticeFirst Legal Advocates & Law Firm LLP.</div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Disclaimer</a>
+        </div>
+        <div style="width: 100%; text-align: center; margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed rgba(255,255,255,0.06); font-size: 0.85rem; color: var(--text-muted);">
+          Developed with distinction by <a href="https://github.com/thehamna73-oss" target="_blank" rel="noopener noreferrer" style="color: var(--accent-gold-light); font-weight: 600;"><i class="fab fa-github"></i> Hamna Imtiaz (thehamna73-oss)</a> | Web Development Capstone Project
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+  <script src="js/case-results.js"></script>
+  <script src="js/consultation.js"></script>
+</body>
+</html>

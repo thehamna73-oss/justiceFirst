@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#070D18"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" stroke="#C59B27" stroke-width="2" stroke-opacity="0.6"/>
+  <!-- Central Pillar -->
+  <line x1="32" y1="12" x2="32" y2="52" stroke="#E5C058" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Top Finial -->
+  <circle cx="32" cy="11" r="3.5" fill="#D4AF37"/>
+  <!-- Horizontal Balance Beam -->
+  <line x1="14" y1="20" x2="50" y2="20" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
+  <!-- Left Strings & Pan -->
+  <line x1="16" y1="20" x2="10" y2="34" stroke="#C59B27" stroke-width="1.5"/>
+  <line x1="16" y1="20" x2="22" y2="34" stroke="#C59B27" stroke-width="1.5"/>
+  <path d="M8 34 Q16 42 24 34 Z" fill="#D4AF37" stroke="#E5C058" stroke-width="1.5"/>
+  <!-- Right Strings & Pan -->
+  <line x1="48" y1="20" x2="42" y2="34" stroke="#C59B27" stroke-width="1.5"/>
+  <line x1="48" y1="20" x2="54" y2="34" stroke="#C59B27" stroke-width="1.5"/>
+  <path d="M40 34 Q48 42 56 34 Z" fill="#D4AF37" stroke="#E5C058" stroke-width="1.5"/>
+  <!-- Base Pedestal -->
+  <rect x="20" y="50" width="24" height="4" rx="2" fill="#D4AF37"/>
+</svg>
